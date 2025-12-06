@@ -1,0 +1,39 @@
+body {
+  transition: 0.3s ease; /* ლამაზი გადასვლა */
+}
+
+
+
+.theme-btn {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid #212529;;
+  font-size: 16px;
+  background-color: #fff;
+  color: #212529;
+  transition: 0.3s ease;
+}
+
+.dark-mode {
+  background-color: #212529;
+  color: #fff;
+}
+
+.light-mode {
+  background-color: #fff;
+  color: #212529;
+}
+
+
+.theme-btn.light-mode {
+  background-color: #fff;
+  color: #212529;
+  border: 2px solid #212529;
+}
+
+.theme-btn.dark-mode {
+  background-color: #212529;
+  color: #fff;
+  border: 2px solid #fff;
+}
